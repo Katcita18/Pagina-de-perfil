@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora -->
+    <meta name="author" content="palifrancisca@gmail.com">
+    <!-- Nombre de la página -->
+    <title>Página de Perfil</title>
+    <!-- Enlazar CSS -->
+    <link rel="stylesheet" href="static/css/style.css">
+    <!-- Enlazar Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <h2 id="perfil">Perfil</h2>
+        <!-- Navbar -->
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Mi Perfil</a>
+            <a href="#">Encontrar Conexiones</a>
+        </nav>
+        <button id="cerrar-sesion">Cerrar Sesión</button>
+    </header>
+    <!-- Sección Completa -->
+    <main>
+        <!-- Sección Banner de Perfil -->
+        <section>
+            <div id="seccion-banner">
+                <div id="banner"></div>
+                <img src="static/images/paula.webp" id="avatar" alt="Paula Cáceres">
+                <div id="info">
+                    <h1>Paula Cáceres</h1>
+                    <p id="residencia">Talca, Chile</p>
+                    <p id="roles"> Ingeniera en Informática</p>
+                    <p id="biografia">Apasionada por el Frontend y la creación de aplicaciones móviles. Me encanta la
+                        música, los videojuegos y el wrestling. Siempre con ganas de innovar y enfrentar nuevos desafíos
+                        creativos.</p>
+                    <button id="editar"><i class="fa-solid fa-gear"></i> Editar Perfil</button>
+                </div>
+            </div>
+            <!-- Sección Educación -->
+            <div id="educacion">
+                <h2>Educacion</h2>
+                <p>Ingeniería en Informática</p>
+                <p>Bootcamp Frontend</p>
+            </div>
+        </section>
+        <!-- Sección de Conexiones -->
+        <aside>
+            <!-- Sección Solicitudes -->
+            <div id="seccion-solicitud-conexion">
+                <h3>Solicitudes de Conexión (2)</h3>
+                <div id="solicitud-conexion">
+                    <div id="datos-conexion">
+                        <img src="static/images/cat.png" alt="avatar">
+                        <p id="nombre">Gatito</p>
+                        <div id="marca">
+                            <i class="fa-jelly fa-regular fa-circle-check"></i>
+                            <i class="fa-regular fa-circle-xmark"></i>
+                        </div>
+                    </div>
+                    <div id="datos-conexion">
+                        <img src="static/images/cheetah.png" alt="avatar">
+                        <p id="nombre">Guepardito</p>
+                        <div id="marca">
+                            <i class="fa-jelly fa-regular fa-circle-check"></i>
+                            <i class="fa-regular fa-circle-xmark"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Sección tus conexiones -->
+            <div id="tus-conexiones">
+                <h3>Tus Conexiones (500+)</h3>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/dog.png" alt="avatar">
+                    <p id="nombre">Perrito</p>
+                </div>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/elephant.png" alt="avatar">
+                    <p id="nombre">Elefantito</p>
+                </div>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/fox.png" alt="avatar">
+                    <p id="nombre">Zorrito</p>
+                </div>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/lion.png" alt="avatar">
+                    <p id="nombre">Leoncito</p>
+                </div>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/wild-boar.png" alt="avatar">
+                    <p id="nombre">Jabalicito</p>
+                </div>
+                <div id="contenido-tus-conexiones">
+                    <img src="static/images/wolf.png" alt="avatar">
+                    <p id="nombre">Lobito</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+    <!-- Enlazar Script -->
+    <script src="static/js/script.js"></script>
+</body>
+
+</html>
